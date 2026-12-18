@@ -6,7 +6,7 @@ const db = createClient(URL, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!, { auth:
 const HISTORY = Deno.env.get("ARBITRAGE_HISTORY_URL") ?? "https://raw.githubusercontent.com/shape3hifter/CryptoArbitragePortal/main/data.csv";
 const RESEND_KEY = Deno.env.get("RESEND_API_KEY") ?? "";
 const EMAIL_TO = Deno.env.get("ARBITRAGE_EMAIL_TO") ?? "shape3hifter@gmail.com";
-const EMAIL_FROM = Deno.env.get("ARBITRAGE_EMAIL_FROM") ?? "Crypto Arbitrage <onboarding@resend.dev>";
+const EMAIL_FROM = "Crypto Arbitrage <alertas@notify.barci.com.br>";
 const Z = 1.5, OPPORTUNITY_STEP = 0.05;
 const json = (x: unknown, s = 200) => new Response(JSON.stringify(x), { status: s, headers: { "content-type": "application/json" } });
 const mean = (a: number[]) => a.reduce((x, y) => x + y, 0) / a.length;
